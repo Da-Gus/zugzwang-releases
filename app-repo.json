@@ -15,22 +15,22 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.1.3",
-          "buildVersion": "3",
-          "date": "2026-12-08T20:37:39Z",
-          "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/Zugzwang-0.1.3.ipa",
-          "size": 110061412,
-          "localizedDescription": "Haptics while stepping through moves; sharper dragging, promotion and capture polish\n\nBuild 3 · feat/board-polish@3b22ee2",
+          "version": "0.1.4",
+          "buildVersion": "4",
+          "date": "2026-12-08T22:25:19Z",
+          "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/Zugzwang-0.1.4.ipa",
+          "size": 111326721,
+          "localizedDescription": "Check indicator options (red square, outline, dot, none); more mini piece sets and styles; green drag outline\n\nBuild 4 · feat/board-polish@4c22f77",
           "minOSVersion": "26.0"
         }
       ],
       "appPermissions": {},
       "screenshotURLs": [],
-      "version": "0.1.3",
-      "versionDate": "2026-12-08T20:37:39Z",
-      "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/Zugzwang-0.1.3.ipa",
-      "size": 110061412,
-      "versionDescription": "Haptics while stepping through moves; sharper dragging, promotion and capture polish\n\nBuild 3 · feat/board-polish@3b22ee2"
+      "version": "0.1.4",
+      "versionDate": "2026-12-08T22:25:19Z",
+      "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/Zugzwang-0.1.4.ipa",
+      "size": 111326721,
+      "versionDescription": "Check indicator options (red square, outline, dot, none); more mini piece sets and styles; green drag outline\n\nBuild 4 · feat/board-polish@4c22f77"
     },
     {
       "name": "Zugzwang Design Lab",
