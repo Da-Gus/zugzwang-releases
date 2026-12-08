@@ -43,22 +43,22 @@
       "category": "developer",
       "versions": [
         {
-          "version": "0.1.1",
-          "buildVersion": "1",
-          "date": "2026-12-08T15:28:32Z",
-          "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.1.ipa",
-          "size": 23362737,
-          "localizedDescription": "First Design Lab: Clubhouse, Playroom and Folio as full mock apps, with compare mode\n\nBuild 1 · feat/design-lab@a2618a2",
+          "version": "0.1.2",
+          "buildVersion": "2",
+          "date": "2026-12-08T16:13:17Z",
+          "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.2.ipa",
+          "size": 24174007,
+          "localizedDescription": "Round 2: Rally, Pulse and Tiles, with four colour themes (Moss, Tide, Plum, Ember)\n\nBuild 2 · feat/design-lab@a6c9cc3",
           "minOSVersion": "26.0"
         }
       ],
       "appPermissions": {},
       "screenshotURLs": [],
-      "version": "0.1.1",
-      "versionDate": "2026-12-08T15:28:32Z",
-      "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.1.ipa",
-      "size": 23362737,
-      "versionDescription": "First Design Lab: Clubhouse, Playroom and Folio as full mock apps, with compare mode\n\nBuild 1 · feat/design-lab@a2618a2"
+      "version": "0.1.2",
+      "versionDate": "2026-12-08T16:13:17Z",
+      "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.2.ipa",
+      "size": 24174007,
+      "versionDescription": "Round 2: Rally, Pulse and Tiles, with four colour themes (Moss, Tide, Plum, Ember)\n\nBuild 2 · feat/design-lab@a6c9cc3"
     }
   ],
   "news": []
