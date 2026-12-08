@@ -31,6 +31,34 @@
       "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/Zugzwang-0.1.2.ipa",
       "size": 110054287,
       "versionDescription": "Stronger haptics (move/capture/check + win/loss/draw patterns), promotion picker on the board, bigger dragged piece, flat mini piece icons\n\nBuild 2 · feat/haptics-figurines-promotion@a490b46"
+    },
+    {
+      "name": "Zugzwang Design Lab",
+      "bundleIdentifier": "nl.zugzwang.designlab",
+      "developerName": "Da-Gus",
+      "subtitle": "Design directions for Zugzwang",
+      "localizedDescription": "Full mock-ups of design directions for Zugzwang, with sample data. Not the real app.",
+      "iconURL": "https://raw.githubusercontent.com/Da-Gus/zugzwang-releases/main/icon.png",
+      "tintColor": "D9A95E",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "buildVersion": "1",
+          "date": "2026-12-08T15:28:32Z",
+          "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.1.ipa",
+          "size": 23362737,
+          "localizedDescription": "First Design Lab: Clubhouse, Playroom and Folio as full mock apps, with compare mode\n\nBuild 1 · feat/design-lab@a2618a2",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {},
+      "screenshotURLs": [],
+      "version": "0.1.1",
+      "versionDate": "2026-12-08T15:28:32Z",
+      "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.1.ipa",
+      "size": 23362737,
+      "versionDescription": "First Design Lab: Clubhouse, Playroom and Folio as full mock apps, with compare mode\n\nBuild 1 · feat/design-lab@a2618a2"
     }
   ],
   "news": []
