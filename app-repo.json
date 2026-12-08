@@ -15,22 +15,22 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.1.1",
-          "buildVersion": "1",
-          "date": "2026-12-08T13:35:16Z",
-          "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/Zugzwang-0.1.1.ipa",
-          "size": 109766692,
-          "localizedDescription": "First build via the release pipeline: play vs Maia/Stockfish with eval bar\n\nBuild 1 · main@e69b0a9",
+          "version": "0.1.2",
+          "buildVersion": "2",
+          "date": "2026-12-08T14:33:02Z",
+          "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/Zugzwang-0.1.2.ipa",
+          "size": 110054287,
+          "localizedDescription": "Stronger haptics (move/capture/check + win/loss/draw patterns), promotion picker on the board, bigger dragged piece, flat mini piece icons\n\nBuild 2 · feat/haptics-figurines-promotion@a490b46",
           "minOSVersion": "26.0"
         }
       ],
       "appPermissions": {},
       "screenshotURLs": [],
-      "version": "0.1.1",
-      "versionDate": "2026-12-08T13:35:16Z",
-      "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/Zugzwang-0.1.1.ipa",
-      "size": 109766692,
-      "versionDescription": "First build via the release pipeline: play vs Maia/Stockfish with eval bar\n\nBuild 1 · main@e69b0a9"
+      "version": "0.1.2",
+      "versionDate": "2026-12-08T14:33:02Z",
+      "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/Zugzwang-0.1.2.ipa",
+      "size": 110054287,
+      "versionDescription": "Stronger haptics (move/capture/check + win/loss/draw patterns), promotion picker on the board, bigger dragged piece, flat mini piece icons\n\nBuild 2 · feat/haptics-figurines-promotion@a490b46"
     }
   ],
   "news": []
