@@ -43,22 +43,22 @@
       "category": "developer",
       "versions": [
         {
-          "version": "0.1.2",
-          "buildVersion": "2",
-          "date": "2026-12-08T16:13:17Z",
-          "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.2.ipa",
-          "size": 24174007,
-          "localizedDescription": "Round 2: Rally, Pulse and Tiles, with four colour themes (Moss, Tide, Plum, Ember)\n\nBuild 2 · feat/design-lab@a6c9cc3",
+          "version": "0.1.3",
+          "buildVersion": "3",
+          "date": "2026-12-08T21:00:01Z",
+          "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.3.ipa",
+          "size": 24429541,
+          "localizedDescription": "Round 3: Path (Duolingo clone), Club (Clubhouse taken further) and Mono (new), twelve screens each, one accent colour\n\nBuild 3 · feat/design-lab@e9dbd5c",
           "minOSVersion": "26.0"
         }
       ],
       "appPermissions": {},
       "screenshotURLs": [],
-      "version": "0.1.2",
-      "versionDate": "2026-12-08T16:13:17Z",
-      "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.2.ipa",
-      "size": 24174007,
-      "versionDescription": "Round 2: Rally, Pulse and Tiles, with four colour themes (Moss, Tide, Plum, Ember)\n\nBuild 2 · feat/design-lab@a6c9cc3"
+      "version": "0.1.3",
+      "versionDate": "2026-12-08T21:00:01Z",
+      "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.3.ipa",
+      "size": 24429541,
+      "versionDescription": "Round 3: Path (Duolingo clone), Club (Clubhouse taken further) and Mono (new), twelve screens each, one accent colour\n\nBuild 3 · feat/design-lab@e9dbd5c"
     }
   ],
   "news": []
