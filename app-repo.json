@@ -1,0 +1,22 @@
+{
+  "name": "Zugzwang",
+  "identifier": "nl.zugzwang.repo",
+  "iconURL": "https://raw.githubusercontent.com/Da-Gus/zugzwang-releases/main/icon.png",
+  "website": "https://github.com/Da-Gus/zugzwang-releases",
+  "apps": [
+    {
+      "name": "Zugzwang",
+      "bundleIdentifier": "nl.zugzwang.app",
+      "developerName": "Da-Gus",
+      "subtitle": "Chess training companion",
+      "localizedDescription": "Personal chess training app: play against Maia (human-like) or Stockfish, with a live evaluation bar. Built from source and released here for sideloading with Feather.",
+      "iconURL": "https://raw.githubusercontent.com/Da-Gus/zugzwang-releases/main/icon.png",
+      "tintColor": "4A7C59",
+      "category": "games",
+      "versions": [],
+      "appPermissions": {},
+      "screenshotURLs": []
+    }
+  ],
+  "news": []
+}
