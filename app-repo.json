@@ -43,22 +43,22 @@
       "category": "developer",
       "versions": [
         {
-          "version": "0.1.4",
-          "buildVersion": "4",
-          "date": "2026-12-08T22:26:13Z",
-          "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.4.ipa",
-          "size": 24858224,
-          "localizedDescription": "Round 4: Native (iOS-style Mono) with a typeface picker; Club removed\n\nBuild 4 · feat/design-lab@975fbf6",
+          "version": "0.1.5",
+          "buildVersion": "5",
+          "date": "2026-12-09T01:12:33Z",
+          "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.5.ipa",
+          "size": 26038684,
+          "localizedDescription": "Round 5: Pebble, a wallet-app style with soft icons, trays, a scrubbable rating chart and its own pieces\n\nBuild 5 · feat/design-lab@84f8a38",
           "minOSVersion": "26.0"
         }
       ],
       "appPermissions": {},
       "screenshotURLs": [],
-      "version": "0.1.4",
-      "versionDate": "2026-12-08T22:26:13Z",
-      "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.4.ipa",
-      "size": 24858224,
-      "versionDescription": "Round 4: Native (iOS-style Mono) with a typeface picker; Club removed\n\nBuild 4 · feat/design-lab@975fbf6"
+      "version": "0.1.5",
+      "versionDate": "2026-12-09T01:12:33Z",
+      "downloadURL": "https://github.com/Da-Gus/zugzwang-releases/releases/download/latest/DesignLab-0.1.5.ipa",
+      "size": 26038684,
+      "versionDescription": "Round 5: Pebble, a wallet-app style with soft icons, trays, a scrubbable rating chart and its own pieces\n\nBuild 5 · feat/design-lab@84f8a38"
     }
   ],
   "news": []
